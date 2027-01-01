@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session categories",
+    "description": "Adds a category tree above the workspace list. Create nested categories with +, then use the tag button on any session or Add to category in its menu to assign it to several categories at once. Categories and assignments are saved in this browser and survive restarts; removing a category never deletes sessions."
+  }
+}

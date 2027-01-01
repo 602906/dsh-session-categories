@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="scbIconRoot" x1="8" y1="6" x2="28" y2="14" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5878ee" />
+      <stop offset="1" stop-color="#3b5bdc" />
+    </linearGradient>
+  </defs>
+  <path d="M12 13V23M24 13V23" stroke="#8b9bd8" stroke-width="1.6" stroke-linecap="round" />
+  <rect x="8" y="6" width="20" height="7" rx="3.5" fill="url(#scbIconRoot)" />
+  <rect x="4.5" y="21" width="13" height="8" rx="4" fill="#c3cdf3" stroke="#6f83cf" stroke-width="1.2" />
+  <rect x="18.5" y="21" width="13" height="8" rx="4" fill="#93a6ec" stroke="#5a70c7" stroke-width="1.2" />
+  <circle cx="12" cy="9.5" r="1.15" fill="#c3cdf3" />
+</svg>

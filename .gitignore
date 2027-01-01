@@ -1,0 +1,14 @@
+# Build output and local packaging artifacts
+/dist/
+*.zip
+*.sha256
+
+# Local tooling
+node_modules/
+__pycache__/
+*.pyc
+
+# Logs and editor/OS files
+*.log
+.DS_Store
+Thumbs.db
